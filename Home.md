@@ -1,3 +1,10 @@
+## Features added for next release
+- Nothing yet 
+
+## 1.1
+_2019-04-09_
+- First release. Extracted from basic-utils and made into its own repo
+
 # Introduction
 #### Purpose
 The purpose of this library is to offer:
