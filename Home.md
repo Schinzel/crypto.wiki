@@ -1,6 +1,6 @@
 # Releases
 ### Features added for next release
-- Nothing yet 
+- Added Base62 encoding
 
 ### 1.1
 _2019-04-09_
