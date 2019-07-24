@@ -2,7 +2,7 @@
 ### Features added for next release
 - Nothing yet
 
-### Features added for next release
+### 1.2
 _2019-07-24_
 - Added Base62 encoding
 - Upgraded dependencies
